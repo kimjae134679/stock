@@ -1,12 +1,5 @@
 {
   "version": "0.5.4",
-  "run_id": 53078557485,
-  "status": "success",
-  "assets": 89,
-  "full_assets": 13,
-  "wave_assets": 13,
-  "daily_assets": 13,
-  "errors": 0,
-  "qqq_wave_templates": 22,
-  "combined_bytes": 5527957
+  "run_id": 53237526138,
+  "status": "building"
 }
